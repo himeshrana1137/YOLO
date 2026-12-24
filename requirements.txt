@@ -1,0 +1,7 @@
+# Deployment dependencies for the YOLOv3 Streamlit web app (OpenCV DNN).
+# Note: gunicorn is not needed (app uses Streamlit, not Flask), and torch is not
+# imported by src/yolo_web.py. See requirements-notebooks.txt for notebook deps.
+# OpenCV 5.x removed the Darknet (.weights/.cfg) importer, so pin <5.
+streamlit>=1.32,<2
+opencv-python-headless>=4.8,<5
+numpy>=1.24,<3

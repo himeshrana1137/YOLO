@@ -1,0 +1,26 @@
+# Python environments & cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Model weights (large binary files; keep tiny weights for deployment)
+weights/*.weights
+!weights/yolov3-tiny.weights
+weights/*.pth
+
+# Datasets, runs, docs & generated outputs
+datasets/kidney_stone/
+runs/
+docs/
+outputs/
+
+# Archived duplicates, checkpoints & empty notebooks
+archive/
+.ipynb_checkpoints/
+anaconda_projects/

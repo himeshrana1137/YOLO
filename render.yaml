@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: yolov3-tiny-object-detection
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run src/yolo_web.py --server.port $PORT --server.address 0.0.0.0 --server.headless true
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.14.4
+      - key: YOLO_WEIGHTS_PATH
+        value: weights/yolov3-tiny.weights
+      - key: YOLO_CFG_PATH
+        value: configs/yolov3-tiny.cfg
+      - key: YOLO_NAMES_PATH
+        value: configs/custom.names.txt

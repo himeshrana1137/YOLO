@@ -1,0 +1,15 @@
+# Additional dependencies for the internship Jupyter notebooks
+# (Heart Disease, Movie Recommendation, Kidney Stone Detection, ML practice).
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+fastai
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+scipy
+nltk
+pillow
+jupyter
